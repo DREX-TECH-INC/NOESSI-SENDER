@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Noesis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px;}
+  label{display:block; font-size:13px; color:var(--ink-soft); margin-bottom:6px; margin-top:18px;}
+  label:first-of-type{margin-top:0;}
+  input, textarea{
+    width:100%; border:1px solid var(--line); background:var(--parchment-dim);
+    padding:11px 12px; font-family:'Inter',sans-serif; font-size:14px; color:var(--ink);
+  }
+  textarea{resize:vertical; min-height:110px;}
+  @media (max-width:800px){ .contact-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo serif" style="text-decoration:none; color:inherit;">Noesis</a>
+    <nav>
+      <a href="catalogue.html">Formations</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="panier.html" class="btn btn-ghost">Panier</a>
+  </div>
+</header>
+
+<section style="border-top:none;">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1 class="serif" style="font-size:38px; margin-top:10px; margin-bottom:40px;">Une question ? Écrivez-nous</h1>
+    <div class="contact-grid">
+      <div>
+        <p style="color:var(--ink-soft); font-size:15px;">Pour toute question sur une formation, un remboursement, ou une demande spécifique, remplissez le formulaire. Réponse sous 48h ouvrées.</p>
+        <p style="margin-top:24px; font-size:14px;"><strong style="font-weight:600;">Email</strong><br>bonjour@noesis-formations.fr</p>
+        <p style="margin-top:16px; font-size:14px;"><strong style="font-weight:600;">Horaires</strong><br>Lundi – vendredi, 9h – 18h</p>
+      </div>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Message envoyé';">
+        <label for="name">Nom</label>
+        <input id="name" type="text" placeholder="Votre nom" required />
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="vous@exemple.fr" required />
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Votre question..." required></textarea>
+        <button type="submit" class="btn btn-primary" style="margin-top:20px;">Envoyer</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="serif" style="font-size:16px;">Noesis</div>
+    <div class="footer-links">
+      <a href="#">Mentions légales</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script src="chatbot.js"></script>
+</body>
+</html>

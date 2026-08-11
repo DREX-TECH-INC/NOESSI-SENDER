@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clarté intérieure — Noesis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .formation-head{display:grid; grid-template-columns:1.4fr 1fr; gap:56px; align-items:start;}
+  .info-box{background:var(--parchment-dim); border:1px solid var(--line); padding:26px;}
+  .info-box .price-big{font-family:'Fraunces',serif; font-size:32px; margin:6px 0 18px;}
+  .info-row{display:flex; justify-content:space-between; padding:10px 0; border-top:1px solid var(--line); font-size:13.5px;}
+  .info-row:first-of-type{border-top:none;}
+  .program-item{border-top:1px solid var(--line); padding:18px 0; display:flex; gap:20px;}
+  .program-item:last-child{border-bottom:1px solid var(--line);}
+  .program-item .wk{font-family:'Fraunces',serif; color:var(--brass-dim); font-size:14px; min-width:64px;}
+  @media (max-width:800px){ .formation-head{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo serif" style="text-decoration:none; color:inherit;">Noesis</a>
+    <nav>
+      <a href="catalogue.html">Formations</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="panier.html" class="btn btn-ghost">Panier</a>
+  </div>
+</header>
+
+<section style="border-top:none; padding-bottom:24px;">
+  <div class="wrap">
+    <p class="eyebrow"><a href="catalogue.html" style="color:inherit; text-decoration:none;">← Catalogue</a></p>
+    <div class="formation-head" style="margin-top:20px;">
+      <div>
+        <h1 class="serif" style="font-size:38px;">Clarté intérieure</h1>
+        <p style="color:var(--ink-soft); margin-top:16px; max-width:520px;">Un parcours de 6 semaines pour identifier ce qui freine réellement vos décisions — pas les symptômes de surface, mais les schémas qui reviennent depuis des années. Chaque semaine combine un module théorique court, un exercice pratique guidé, et un temps de groupe en visio.</p>
+
+        <h2 class="serif" style="font-size:22px; margin-top:44px; margin-bottom:8px;">Programme</h2>
+        <div style="margin-top:10px;">
+          <div class="program-item"><span class="wk">Semaine 1</span><p>Cartographier vos décisions des deux dernières années et repérer les schémas récurrents.</p></div>
+          <div class="program-item"><span class="wk">Semaine 2</span><p>Distinguer une vraie hésitation d'une peur déguisée en prudence.</p></div>
+          <div class="program-item"><span class="wk">Semaine 3</span><p>Travailler avec les décisions qui reviennent sans cesse sans jamais se résoudre.</p></div>
+          <div class="program-item"><span class="wk">Semaine 4</span><p>Construire un cadre de décision personnel, testé en groupe.</p></div>
+          <div class="program-item"><span class="wk">Semaine 5</span><p>Mise en pratique sur une décision réelle en cours dans votre vie.</p></div>
+          <div class="program-item"><span class="wk">Semaine 6</span><p>Bilan individuel et plan de maintien à 3 mois.</p></div>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <p class="eyebrow">Tarif</p>
+        <p class="price-big">340 €</p>
+        <div class="info-row"><span>Durée</span><span>6 semaines</span></div>
+        <div class="info-row"><span>Format</span><span>Visio + auto-formation</span></div>
+        <div class="info-row"><span>Groupe</span><span>12 personnes max</span></div>
+        <div class="info-row"><span>Accès</span><span>À vie</span></div>
+        <div class="info-row"><span>Suivi</span><span>Session à 3 mois incluse</span></div>
+        <a href="panier.html" class="btn btn-primary" style="width:100%; text-align:center; margin-top:22px;">Réserver ma place</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="serif" style="font-size:16px;">Noesis</div>
+    <div class="footer-links">
+      <a href="#">Mentions légales</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script src="chatbot.js"></script>
+</body>
+</html>
